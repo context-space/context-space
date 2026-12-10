@@ -1,0 +1,203 @@
+{
+  "name": "Floo",
+  "description": "Floo - 使用您的代理构建和运行生产 Web 应用：托管、Postgres、身份验证、定时任务和存储，通过 MCP 管理。",
+  "categories": [
+    "开发者",
+    "托管"
+  ],
+  "permissions": [
+    {
+      "identifier": "mcp_tools_access",
+      "name": "MCP 工具访问",
+      "description": "访问 MCP 服务器工具"
+    }
+  ],
+  "operations": [
+    {
+      "identifier": "list_orgs",
+      "name": "列出组织",
+      "description": "列出您的 Floo 组织",
+      "parameters": null
+    },
+    {
+      "identifier": "list_apps",
+      "name": "列出应用",
+      "description": "列出 Floo 组织中的应用",
+      "parameters": null
+    },
+    {
+      "identifier": "plan_deploy",
+      "name": "规划部署",
+      "description": "决定应用代码的存放位置并获取下一步调用；不创建任何内容",
+      "parameters": null
+    },
+    {
+      "identifier": "create_app",
+      "name": "创建应用",
+      "description": "从 GitHub 仓库或使用 Floo 托管的代码创建应用",
+      "parameters": null
+    },
+    {
+      "identifier": "get_app_status",
+      "name": "获取应用状态",
+      "description": "检查提交是否已在 dev 上线；如未上线，说明原因和下一步",
+      "parameters": null
+    },
+    {
+      "identifier": "list_files",
+      "name": "列出文件",
+      "description": "列出 Floo 托管应用中的文件",
+      "parameters": null
+    },
+    {
+      "identifier": "read_file",
+      "name": "读取文件",
+      "description": "读取 Floo 托管应用中的文件",
+      "parameters": null
+    },
+    {
+      "identifier": "write_files",
+      "name": "写入文件",
+      "description": "更改 Floo 托管应用的代码；每次调用是一次提交并部署到 dev",
+      "parameters": null
+    },
+    {
+      "identifier": "create_git_token",
+      "name": "创建 Git 令牌",
+      "description": "为 Floo 托管应用的仓库创建短期 Git 密码",
+      "parameters": null
+    },
+    {
+      "identifier": "begin_github_setup",
+      "name": "开始 GitHub 设置",
+      "description": "在拥有仓库的账户上安装 Floo 的 GitHub App",
+      "parameters": null
+    },
+    {
+      "identifier": "poll_github_setup",
+      "name": "轮询 GitHub 设置",
+      "description": "检查 Floo GitHub App 设置的状态",
+      "parameters": null
+    },
+    {
+      "identifier": "set_app_source",
+      "name": "设置应用源",
+      "description": "将现有应用指向 GitHub 仓库",
+      "parameters": null
+    },
+    {
+      "identifier": "list_deploys",
+      "name": "列出部署",
+      "description": "列出应用的部署",
+      "parameters": null
+    },
+    {
+      "identifier": "get_deploy",
+      "name": "获取部署",
+      "description": "获取部署，可选择等待其完成",
+      "parameters": null
+    },
+    {
+      "identifier": "list_deploy_steps",
+      "name": "列出部署步骤",
+      "description": "列出部署的步骤",
+      "parameters": null
+    },
+    {
+      "identifier": "create_deploy",
+      "name": "创建部署",
+      "description": "开始一次部署",
+      "parameters": null
+    },
+    {
+      "identifier": "get_logs",
+      "name": "获取日志",
+      "description": "获取应用的运行时日志",
+      "parameters": null
+    },
+    {
+      "identifier": "set_env_var",
+      "name": "设置环境变量",
+      "description": "为应用设置环境变量或密钥",
+      "parameters": null
+    },
+    {
+      "identifier": "restart_app",
+      "name": "重启应用",
+      "description": "重启应用以应用更改",
+      "parameters": null
+    },
+    {
+      "identifier": "invite_to_app",
+      "name": "邀请到应用",
+      "description": "通过电子邮件邀请某人登录应用",
+      "parameters": null
+    },
+    {
+      "identifier": "list_releases",
+      "name": "列出版本",
+      "description": "列出应用的版本",
+      "parameters": null
+    },
+    {
+      "identifier": "promote_app",
+      "name": "推广应用",
+      "description": "推广应用版本",
+      "parameters": null
+    },
+    {
+      "identifier": "rollback_deploy",
+      "name": "回滚部署",
+      "description": "回滚一次部署",
+      "parameters": null
+    },
+    {
+      "identifier": "get_spend_cap",
+      "name": "获取支出上限",
+      "description": "获取支出上限",
+      "parameters": null
+    },
+    {
+      "identifier": "get_paygo_balance",
+      "name": "获取按量付费余额",
+      "description": "获取剩余的按量付费额度",
+      "parameters": null
+    },
+    {
+      "identifier": "search_api",
+      "name": "搜索 API",
+      "description": "查找 Floo API 操作",
+      "parameters": null
+    },
+    {
+      "identifier": "read_api",
+      "name": "读取 API",
+      "description": "调用 Floo API 的读取操作",
+      "parameters": null
+    },
+    {
+      "identifier": "write_api",
+      "name": "写入 API",
+      "description": "调用 Floo API 的写入操作",
+      "parameters": null
+    },
+    {
+      "identifier": "search_app_api",
+      "name": "搜索应用 API",
+      "description": "查找您自己的应用 API 中的路由",
+      "parameters": null
+    },
+    {
+      "identifier": "read_app_api",
+      "name": "读取应用 API",
+      "description": "以您的身份调用您自己应用的读取路由",
+      "parameters": null
+    },
+    {
+      "identifier": "write_app_api",
+      "name": "写入应用 API",
+      "description": "以您的身份调用您自己应用的写入路由",
+      "parameters": null
+    }
+  ]
+}
