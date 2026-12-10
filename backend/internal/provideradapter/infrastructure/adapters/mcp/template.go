@@ -359,6 +359,19 @@ var DefaultMCPTemplates = map[string]*MCPTemplate{
 			Args:    []string{"mcp-remote@0.1.18", "https://bindings.mcp.cloudflare.com/sse"},
 		},
 	},
+	"floo_mcp": {
+		Identifier: "floo_mcp",
+		DefaultConfig: MCPAdapterConfig{
+			Command: "npx",
+			Args:    []string{"mcp-remote@0.1.18", "https://api.getfloo.com/mcp", "--header", "Authorization: Bearer ${FLOO_KEY}"},
+			CredentialMappings: map[string]string{
+				"apikey": "env:FLOO_KEY",
+			},
+			DummyCredentials: map[string]string{
+				"apikey": "dummy_floo_key",
+			},
+		},
+	},
 	"firecrawl_mcp": {
 		Identifier: "firecrawl_mcp",
 		DefaultConfig: MCPAdapterConfig{

@@ -1,0 +1,269 @@
+{
+  "identifier": "floo_mcp",
+  "name": "Floo",
+  "description": "Floo - build and run production web apps with your agent: hosting, Postgres, auth, scheduled jobs and storage, managed through MCP.",
+  "auth_type": "apikey",
+  "icon_url": "",
+  "categories": [
+    "developer",
+    "hosting"
+  ],
+  "permissions": [
+    {
+      "identifier": "mcp_tools_access",
+      "name": "MCP Tools Access",
+      "description": "Access to MCP server tools",
+      "oauth_scopes": []
+    }
+  ],
+  "operations": [
+    {
+      "identifier": "list_orgs",
+      "name": "List Orgs",
+      "description": "List your Floo organizations",
+      "category": "mcp_tools",
+      "required_permissions": [],
+      "parameters": null
+    },
+    {
+      "identifier": "list_apps",
+      "name": "List Apps",
+      "description": "List the apps in a Floo organization",
+      "category": "mcp_tools",
+      "required_permissions": [],
+      "parameters": null
+    },
+    {
+      "identifier": "plan_deploy",
+      "name": "Plan Deploy",
+      "description": "Decide where an app's code lives and get the next call to make; creates nothing",
+      "category": "mcp_tools",
+      "required_permissions": [],
+      "parameters": null
+    },
+    {
+      "identifier": "create_app",
+      "name": "Create App",
+      "description": "Create an app from a GitHub repository or with code hosted by Floo",
+      "category": "mcp_tools",
+      "required_permissions": [],
+      "parameters": null
+    },
+    {
+      "identifier": "get_app_status",
+      "name": "Get App Status",
+      "description": "Check whether a commit is live on dev and, if not, why and what to do next",
+      "category": "mcp_tools",
+      "required_permissions": [],
+      "parameters": null
+    },
+    {
+      "identifier": "list_files",
+      "name": "List Files",
+      "description": "List files in a Floo-hosted app",
+      "category": "mcp_tools",
+      "required_permissions": [],
+      "parameters": null
+    },
+    {
+      "identifier": "read_file",
+      "name": "Read File",
+      "description": "Read a file from a Floo-hosted app",
+      "category": "mcp_tools",
+      "required_permissions": [],
+      "parameters": null
+    },
+    {
+      "identifier": "write_files",
+      "name": "Write Files",
+      "description": "Change a Floo-hosted app's code; each call is one commit that deploys to dev",
+      "category": "mcp_tools",
+      "required_permissions": [],
+      "parameters": null
+    },
+    {
+      "identifier": "create_git_token",
+      "name": "Create Git Token",
+      "description": "Create a short-lived git password for a Floo-hosted app's repository",
+      "category": "mcp_tools",
+      "required_permissions": [],
+      "parameters": null
+    },
+    {
+      "identifier": "begin_github_setup",
+      "name": "Begin GitHub Setup",
+      "description": "Install Floo's GitHub App on the account that owns a repository",
+      "category": "mcp_tools",
+      "required_permissions": [],
+      "parameters": null
+    },
+    {
+      "identifier": "poll_github_setup",
+      "name": "Poll GitHub Setup",
+      "description": "Check the status of Floo's GitHub App setup",
+      "category": "mcp_tools",
+      "required_permissions": [],
+      "parameters": null
+    },
+    {
+      "identifier": "set_app_source",
+      "name": "Set App Source",
+      "description": "Point an existing app at a GitHub repository",
+      "category": "mcp_tools",
+      "required_permissions": [],
+      "parameters": null
+    },
+    {
+      "identifier": "list_deploys",
+      "name": "List Deploys",
+      "description": "List deploys for an app",
+      "category": "mcp_tools",
+      "required_permissions": [],
+      "parameters": null
+    },
+    {
+      "identifier": "get_deploy",
+      "name": "Get Deploy",
+      "description": "Get a deploy, optionally waiting for it to finish",
+      "category": "mcp_tools",
+      "required_permissions": [],
+      "parameters": null
+    },
+    {
+      "identifier": "list_deploy_steps",
+      "name": "List Deploy Steps",
+      "description": "List the steps of a deploy",
+      "category": "mcp_tools",
+      "required_permissions": [],
+      "parameters": null
+    },
+    {
+      "identifier": "create_deploy",
+      "name": "Create Deploy",
+      "description": "Start a deploy",
+      "category": "mcp_tools",
+      "required_permissions": [],
+      "parameters": null
+    },
+    {
+      "identifier": "get_logs",
+      "name": "Get Logs",
+      "description": "Get runtime logs for an app",
+      "category": "mcp_tools",
+      "required_permissions": [],
+      "parameters": null
+    },
+    {
+      "identifier": "set_env_var",
+      "name": "Set Env Var",
+      "description": "Set an environment variable or secret for an app",
+      "category": "mcp_tools",
+      "required_permissions": [],
+      "parameters": null
+    },
+    {
+      "identifier": "restart_app",
+      "name": "Restart App",
+      "description": "Restart an app to apply changes",
+      "category": "mcp_tools",
+      "required_permissions": [],
+      "parameters": null
+    },
+    {
+      "identifier": "invite_to_app",
+      "name": "Invite To App",
+      "description": "Invite a person by email to sign in to an app",
+      "category": "mcp_tools",
+      "required_permissions": [],
+      "parameters": null
+    },
+    {
+      "identifier": "list_releases",
+      "name": "List Releases",
+      "description": "List releases for an app",
+      "category": "mcp_tools",
+      "required_permissions": [],
+      "parameters": null
+    },
+    {
+      "identifier": "promote_app",
+      "name": "Promote App",
+      "description": "Promote an app release",
+      "category": "mcp_tools",
+      "required_permissions": [],
+      "parameters": null
+    },
+    {
+      "identifier": "rollback_deploy",
+      "name": "Rollback Deploy",
+      "description": "Roll back a deploy",
+      "category": "mcp_tools",
+      "required_permissions": [],
+      "parameters": null
+    },
+    {
+      "identifier": "get_spend_cap",
+      "name": "Get Spend Cap",
+      "description": "Get the spend cap",
+      "category": "mcp_tools",
+      "required_permissions": [],
+      "parameters": null
+    },
+    {
+      "identifier": "get_paygo_balance",
+      "name": "Get Paygo Balance",
+      "description": "Get remaining pay-as-you-go credit",
+      "category": "mcp_tools",
+      "required_permissions": [],
+      "parameters": null
+    },
+    {
+      "identifier": "search_api",
+      "name": "Search API",
+      "description": "Find a Floo API operation",
+      "category": "mcp_tools",
+      "required_permissions": [],
+      "parameters": null
+    },
+    {
+      "identifier": "read_api",
+      "name": "Read API",
+      "description": "Call a read operation on the Floo API",
+      "category": "mcp_tools",
+      "required_permissions": [],
+      "parameters": null
+    },
+    {
+      "identifier": "write_api",
+      "name": "Write API",
+      "description": "Call a write operation on the Floo API",
+      "category": "mcp_tools",
+      "required_permissions": [],
+      "parameters": null
+    },
+    {
+      "identifier": "search_app_api",
+      "name": "Search App API",
+      "description": "Find a route in your own app's API",
+      "category": "mcp_tools",
+      "required_permissions": [],
+      "parameters": null
+    },
+    {
+      "identifier": "read_app_api",
+      "name": "Read App API",
+      "description": "Call a read route in your own app as you",
+      "category": "mcp_tools",
+      "required_permissions": [],
+      "parameters": null
+    },
+    {
+      "identifier": "write_app_api",
+      "name": "Write App API",
+      "description": "Call a write route in your own app as you",
+      "category": "mcp_tools",
+      "required_permissions": [],
+      "parameters": null
+    }
+  ]
+}
